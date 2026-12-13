@@ -205,15 +205,15 @@ These recommendations are starting points for further investigation. The dataset
 
 | Worksheet | Purpose |
 |---|---|
-| Raw_Data | Original transaction records |
-| Cleaned Data | Prepared data with calculated fields |
-| Region Analysis | Regional sales performance |
-| Product Analysis | Product-wise revenue analysis |
-| Category Analysis | Category-wise revenue analysis |
-| Monthly Analysis | Monthly revenue trends |
-| Profit Analysis | Product-wise profit analysis |
-| KPI Analysis | Key business metrics |
-| Sales Dashboard | Consolidated visual performance report |
+| Raw_Data | Original sales transaction records |
+| Cleaned Data | Cleaned data with calculated columns |
+| Region Analysis | Region-wise sales performance |
+| Product Analysis | Product-wise revenue performance |
+| Category Analysis | Category-wise sales performance |
+| Monthly Analysis | Monthly sales, profit, and trend analysis |
+| Profit Analysis | Product-wise profitability analysis |
+| KPI Analysis | Summary of key business metrics |
+| Sales Dashboard | Consolidated sales performance dashboard |
 
 ## Project Outcome
 
@@ -229,4 +229,4 @@ It covers the complete analytical process, from data cleaning and preparation to
 
 Aspiring Data Analyst
 
-**Skills:** Microsoft Excel | Data Analysis
+**Project Tools & Skills:** Microsoft Excel | Data Cleaning | Excel Formulas | Pivot Tables | Data Visualization | Business Analysis
