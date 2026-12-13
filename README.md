@@ -229,4 +229,4 @@ It covers the complete analytical process, from data cleaning and preparation to
 
 Aspiring Data Analyst
 
-**Skills:** Microsoft Excel | SQL | Power BI | Data Analysis
+**Skills:** Microsoft Excel | Data Analysis
