@@ -234,7 +234,7 @@ Aspiring Data Analyst
 ## Project Screenshots
 
 ### Regional Sales Analysis
-![Region Analysis](Screenshots/region-analysis.png)
+![Region Analysis](Screenshots/Screenshot%202026-12-13%20234733.png)
 
 ### Product Sales Analysis
 ![Product Analysis](Screenshots/Screenshot%202026-12-13%20231637.png)
