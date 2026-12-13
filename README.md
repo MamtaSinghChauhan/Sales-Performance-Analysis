@@ -230,3 +230,23 @@ It covers the complete analytical process, from data cleaning and preparation to
 Aspiring Data Analyst
 
 **Project Tools & Skills:** Microsoft Excel | Data Cleaning | Excel Formulas | Pivot Tables | Data Visualization | Business Analysis
+
+## Project Screenshots
+
+### Regional Sales Analysis
+![Region Analysis](Screenshots/region-analysis.png)
+
+### Product Sales Analysis
+![Product Analysis](Screenshots/Screenshot%202026-12-13%20231637.png)
+
+### Category Sales Analysis
+![Category Analysis](Screenshots/Screenshot%202026-12-13%20231617.png)
+
+### Monthly Sales Analysis
+![Monthly Analysis](Screenshots/Screenshot%202026-12-13%20231604.png)
+
+### Profitability Analysis
+![Profit Analysis](Screenshots/Screenshot%202026-12-13%20231551.png)
+
+### Sales Dashboard
+![Sales Dashboard](Screenshots/Screenshot%202026-12-13%20231533.png)
